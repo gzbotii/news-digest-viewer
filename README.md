@@ -18,6 +18,23 @@ and the data file, the page loads Tailwind (Play CDN, `cdn.tailwindcss.com`) and
 fonts (Google Fonts). Styling is Tailwind utility classes plus a few CSS variables for the light/dark themes;
 the theme follows the system setting and the header button overrides it (saved in the browser).
 
+## Password
+
+The page asks for a password once; after a correct entry a cookie keeps the browser logged in for 30 days.
+Only the SHA-256 hash of the password is in `index.html` (`PASSWORD_SHA256`). To change it, hash the new
+password and replace the value (everyone then has to log in again):
+
+```
+# Git Bash / macOS / Linux
+printf '%s' 'new password' | sha256sum
+
+# PowerShell
+$s = [IO.MemoryStream]::new([Text.Encoding]::UTF8.GetBytes('new password')); (Get-FileHash -InputStream $s -Algorithm SHA256).Hash.ToLower()
+```
+
+This is a light gate, not real security: the data file on the `data` branch can still be read directly by
+anyone who knows the address, if the repo is public.
+
 ## Preview locally
 
 Outside `*.github.io` the page loads `sample-digests.json` (fake content) instead:

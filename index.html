@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>News digest</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8D%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -78,6 +79,16 @@
     <main class="pt-10">
       <h1 id="title" class="mb-6 ml-1 text-4xl font-semibold leading-[1.1] tracking-[-0.035em] sm:text-[44px]"></h1>
       <p id="message" class="ml-1 text-ink2" hidden></p>
+      <form id="gate" hidden class="flex max-w-sm flex-col gap-3 rounded-[22px] border border-edge bg-glass p-5 shadow-glass backdrop-blur-2xl backdrop-saturate-150 sm:px-[22px]">
+        <label id="gate-label" for="gate-pw" class="font-mono text-[11px] font-bold uppercase leading-none tracking-[.12em] text-ink2"></label>
+        <div class="flex gap-2">
+          <input id="gate-pw" type="password" autocomplete="current-password" required
+            class="min-w-0 flex-1 rounded-full border border-edge bg-glass px-4 py-2.5 text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep">
+          <button id="gate-btn" type="submit"
+            class="rounded-full bg-green px-5 py-2.5 font-semibold text-on-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep"></button>
+        </div>
+        <p id="gate-err" role="alert" class="text-sm text-warn"></p>
+      </form>
       <div id="content" hidden>
         <section id="stats" aria-label="At a glance" class="mb-8 flex flex-wrap gap-4"></section>
         <div class="flex flex-wrap items-start gap-6">
@@ -130,6 +141,9 @@
     keyHigh: "9–10: highest rated",
     keyRest: "1–8: the rest",
     themeLabel: "Switch light or dark theme",
+    pwLabel: "Password",
+    pwButton: "Open",
+    pwWrong: "Wrong password.",
     locale: "en-GB",
   };
   // On GitHub Pages the digests come from this repo's `data` branch, which the crawler replaces every run.
@@ -160,6 +174,40 @@
     return node;
   }
   const $ = id => document.getElementById(id);
+
+  // Password gate. Only the SHA-256 hash of the password is stored here; a correct entry is remembered
+  // in a cookie for 30 days. To change the password, put the hash of the new one here (see README).
+  const PASSWORD_SHA256 = "cf43e029efe6476e1f7f84691f89c876818610c2eaeaeb881103790a48745b82";
+  const AUTH_COOKIE = "digest_auth";
+  async function sha256(text) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+  const isAuthed = () => document.cookie.split("; ").includes(`${AUTH_COOKIE}=${PASSWORD_SHA256}`);
+  function remember() {
+    const secure = location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = `${AUTH_COOKIE}=${PASSWORD_SHA256}; Max-Age=2592000; Path=/; SameSite=Lax${secure}`;
+  }
+  function showGate() {
+    $("message").hidden = true;
+    $("content").hidden = true;
+    $("gate-label").textContent = L.pwLabel;
+    $("gate-btn").textContent = L.pwButton;
+    $("gate").hidden = false;
+    $("gate-pw").focus();
+  }
+  $("gate").addEventListener("submit", async ev => {
+    ev.preventDefault();
+    if (await sha256($("gate-pw").value) === PASSWORD_SHA256) {
+      remember();
+      $("gate").hidden = true;
+      $("gate-pw").value = "";
+      load();
+    } else {
+      $("gate-err").textContent = L.pwWrong;
+      $("gate-pw").select();
+    }
+  });
 
   // Titles and summaries come from crawled feeds: only text nodes, and only http(s) links.
   function safeUrl(u) {
@@ -193,9 +241,14 @@
     const box = el("span", { className: "mt-0.5 flex flex-wrap gap-1.5 text-xs font-medium" });
     for (const s of sources) {
       const href = safeUrl(s.url);
+      let a;
       box.append(href
-        ? el("a", { href, target: "_blank", rel: "noopener noreferrer", title: s.title || "", textContent: `${s.name} ↗`,
-                    className: `rounded-full bg-track px-2.5 py-1.5 text-deep hover:text-ink hover:underline ${FOCUS}` })
+        ? (a = el("a", { href, target: "_blank", rel: "noopener noreferrer", title: s.title || "",
+                         className: `inline-flex items-center gap-1 rounded-full bg-track px-2.5 py-1.5 text-deep hover:text-ink hover:underline ${FOCUS}` },
+                  el("span", { textContent: s.name })),
+           // short, thick arrow at exactly 45°
+           a.insertAdjacentHTML("beforeend", '<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true" class="flex-none"><path d="M2 8L8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'),
+           a)
         : el("span", { className: "rounded-full bg-track px-2.5 py-1.5 text-ink2", textContent: String(s.name) }));
     }
     return box;
@@ -261,6 +314,7 @@
     $("theme").setAttribute("aria-label", L.themeLabel);
     $("runs-h").textContent = L.runs;
     $("bars-h").textContent = L.itemsPerRun;
+    if (!isAuthed()) { showGate(); return; }
     setMessage(L.loading);
     let doc;
     try {
