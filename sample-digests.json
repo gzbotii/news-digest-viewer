@@ -1,0 +1,291 @@
+{
+ "updated": "2026-12-10T20:00:00Z",
+ "runs": [
+  {
+   "start": "2026-12-10T08:00:00Z",
+   "end": "2026-12-10T20:00:00Z",
+   "new_items": 170,
+   "failed_sources": [
+    "Example Feed"
+   ],
+   "stories": [
+    {
+     "headline": "Sample story 1 of digest 3",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 9,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 1.1",
+       "url": "https://example.com/run1/story1/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 1.2",
+       "url": "https://example.com/run1/story1/2"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 2 of digest 3",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 2.1",
+       "url": "https://example.com/run1/story2/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 2.2",
+       "url": "https://example.com/run1/story2/2"
+      },
+      {
+       "name": "Example Source 3",
+       "title": "Sample article 2.3",
+       "url": "https://example.com/run1/story2/3"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 3 of digest 3",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 3.1",
+       "url": "https://example.com/run1/story3/1"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 4 of digest 3",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 4.1",
+       "url": "https://example.com/run1/story4/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 4.2",
+       "url": "https://example.com/run1/story4/2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-09T20:00:00Z",
+   "end": "2026-12-10T08:00:00Z",
+   "new_items": 190,
+   "failed_sources": [],
+   "stories": [
+    {
+     "headline": "Sample story 1 of digest 2",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 9,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 1.1",
+       "url": "https://example.com/run2/story1/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 1.2",
+       "url": "https://example.com/run2/story1/2"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 2 of digest 2",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 2.1",
+       "url": "https://example.com/run2/story2/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 2.2",
+       "url": "https://example.com/run2/story2/2"
+      },
+      {
+       "name": "Example Source 3",
+       "title": "Sample article 2.3",
+       "url": "https://example.com/run2/story2/3"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 3 of digest 2",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 3.1",
+       "url": "https://example.com/run2/story3/1"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 4 of digest 2",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 4.1",
+       "url": "https://example.com/run2/story4/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 4.2",
+       "url": "https://example.com/run2/story4/2"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 5 of digest 2",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 10,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 5.1",
+       "url": "https://example.com/run2/story5/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 5.2",
+       "url": "https://example.com/run2/story5/2"
+      },
+      {
+       "name": "Example Source 3",
+       "title": "Sample article 5.3",
+       "url": "https://example.com/run2/story5/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-09T08:00:00Z",
+   "end": "2026-12-09T20:00:00Z",
+   "new_items": 210,
+   "failed_sources": [],
+   "stories": [
+    {
+     "headline": "Sample story 1 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 9,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 1.1",
+       "url": "https://example.com/run3/story1/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 1.2",
+       "url": "https://example.com/run3/story1/2"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 2 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 2.1",
+       "url": "https://example.com/run3/story2/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 2.2",
+       "url": "https://example.com/run3/story2/2"
+      },
+      {
+       "name": "Example Source 3",
+       "title": "Sample article 2.3",
+       "url": "https://example.com/run3/story2/3"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 3 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 3.1",
+       "url": "https://example.com/run3/story3/1"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 4 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 4.1",
+       "url": "https://example.com/run3/story4/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 4.2",
+       "url": "https://example.com/run3/story4/2"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 5 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 10,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 5.1",
+       "url": "https://example.com/run3/story5/1"
+      },
+      {
+       "name": "Example Source 2",
+       "title": "Sample article 5.2",
+       "url": "https://example.com/run3/story5/2"
+      },
+      {
+       "name": "Example Source 3",
+       "title": "Sample article 5.3",
+       "url": "https://example.com/run3/story5/3"
+      }
+     ]
+    },
+    {
+     "headline": "Sample story 6 of digest 1",
+     "summary": "Placeholder summary, 60–100 characters long, in the digest language.",
+     "score": 9,
+     "sources": [
+      {
+       "name": "Example Source 1",
+       "title": "Sample article 6.1",
+       "url": "https://example.com/run3/story6/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
