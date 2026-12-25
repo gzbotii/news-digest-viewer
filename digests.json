@@ -1,0 +1,1033 @@
+{
+ "updated": "2026-12-25T06:41:19Z",
+ "runs": [
+  {
+   "start": "2026-12-24T18:41:19Z",
+   "end": "2026-12-25T06:41:19Z",
+   "new_items": 48,
+   "failed_sources": [
+    "@Tesla",
+    "@teslaeurope",
+    "@TeslaCharging",
+    "@elonmusk",
+    "@BYDGlobal",
+    "@catl_official",
+    "@XiaomiEV",
+    "@XPengMotors",
+    "@NIOGlobal",
+    "@Rivian",
+    "@LucidMotors",
+    "@Waymo",
+    "@HMGnewsroom",
+    "@ACEA_auto",
+    "@PorscheNewsroom"
+   ],
+   "stories": [
+    {
+     "headline": "Videón mutatták meg a Tesla Cybercab kézi vezérlését",
+     "summary": "A képernyőn megjelenő virtuális botkormánnyal kormányozni, irányt váltani és dudálni is lehet.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Not a Tesla App",
+       "title": "How Tesla’s Manual Cybercab Controls Look and Work",
+       "url": "https://www.notateslaapp.com/news/5252/how-teslas-manual-cybercab-controls-look-and-work"
+      }
+     ]
+    },
+    {
+     "headline": "Az FSD 15.2-ben koppintással választható ki a parkolóhely",
+     "summary": "A Reality View nézetben azt is meg lehet adni, hogy az autó orral vagy tolatva álljon be.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Teslarati",
+       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+       "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/"
+      },
+      {
+       "name": "Not a Tesla App",
+       "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
+       "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in"
+      },
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Tesla Shows New Tap-to-Park Feature Coming With FSD v15.2 [Video]",
+       "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-reality-view-tap-to-park/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-fsd-v15-2-reality-view-tap-to-park"
+      }
+     ]
+    },
+    {
+     "headline": "Beázásra és felváló tetőlécekre panaszkodnak az Xpeng X9 tulajdonosai",
+     "summary": "A panaszok hónapokkal azután jelentek meg, hogy az Xpeng 33 473 X9-est hívott vissza.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Xpeng’s X9 MPV faces new quality complaints as owners report leaks, lifting roof trim",
+       "url": "https://carnewschina.com/2026/12/25/xpengs-x9-mpv-faces-new-quality-complaints-as-owners-report-leaks-lifting-roof-trim/"
+      }
+     ]
+    },
+    {
+     "headline": "34 tonnával terhelték meg a Geely Battleship 700 karosszériáját",
+     "summary": "Az ajtók a próba után is nyithatók maradtak; a modell Project KO11 néven debütál Brüsszelben.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Geely Battleship 700 survives 34-tonne load ahead of Project KO11 European launch",
+       "url": "https://carnewschina.com/2026/12/25/geely-battleship-700-34-tonne-load-project-ko11/"
+      }
+     ]
+    },
+    {
+     "headline": "1468 kilométert ment egy tankolással a hidrogénes Hyundai Nexo",
+     "summary": "A korábbi Toyota-rekordot közúton, takarékos vezetéssel döntötték meg.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Carscoops",
+       "title": "Hyundai's Hydrogen Nexo Drives 912 Miles To Beat Toyota's Record",
+       "url": "https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/"
+      }
+     ]
+    },
+    {
+     "headline": "Egy akkumulátor-felújítónak hirdetett szert vizsgált a 36Kr",
+     "summary": "A szerző cáfolja a villanyautók akkumulátorához kínált szer állítólagos hatását.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "36Kr",
+       "title": "The Viral \"EV Life-Restoring Potion\" I Praised Nonstop Last Year: Fully Debunked & Exposed",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SakV2c2syMGlRR1l0T0p2ZElSTGM4VHJHenFyUGNWMWV2SEEwNlh4d1oyeVBOZVVtbXZmWVA3TGM2MnlsZkFMMkVScXhCWEJIcE9N?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "A hálózatra kapcsolt autók adatokat továbbítanak a cégeknek",
+     "summary": "Az InsideEVs azt vizsgálta, mennyit tudnak a tulajdonosok az autójuk adatmegosztásáról.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "InsideEVs",
+       "title": "Connected Cars Share A Lot More Data With Companies Than Owners May Realize",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YMFJnbVdYaEdscVBLRlk5dUJrckZPSzhMYmxCd3ZRdU1kWGNTbl9Zb3o4X3BWbUE2SVdvcURkS1RnVXdfQlo4Q3U1cEtfTnhSUExiRW5aY28yMnkzeTREUDYxZ2hHSHlkclhQNzdkcWxPRktrbXNLWGNUSQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Vietnámban piacra került a Volkswagen ID. ERA 9X",
+     "summary": "A VW első exportált, Kínában fejlesztett konnektoros modellje 115 400 dollárba kerül.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Volkswagen launches ID. Era 9X in Vietnam, its first China-developed NEV export",
+       "url": "https://carnewschina.com/2026/12/25/volkswagen-id-era-9x-vietnam-launch-first-china-nev-export/"
+      },
+      {
+       "name": "CnEVPost",
+       "title": "VW exports China-developed NEV for first time as ID. ERA 9X hits Vietnam",
+       "url": "https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "A Xiaomi 5,71 százalékra növeli részesedését a CALB-ban",
+     "summary": "A kínai akkumulátorgyártóba tervezett további befektetés közel 100 millió dollár.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "International Business Times",
+       "title": "Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00NlhSYml4SFVha0luYjJHSWpHb0U4SkVRd0JKZUxxdlFEZGhUN1N4aXpJYThfRl9GbUdja0JBV3YwSDlmMDI3RFBlRTk4a1djU0xaRGJuQ2xBX05pZmpLM2dLQ09xWkdGcGFPaHhjNVlTUUhjMW9B?oc=5"
+      },
+      {
+       "name": "ShiftDelete.Net",
+       "title": "Xiaomi to Raise Its Stake in EV Battery Maker CALB to 5.71%",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ISGFXMC1BazVoUFhlM3dTRThlaFhlTzB2VHIxWGoyR19ISXBZOFJRdFhCcE9wZkRuUVdaeVZrbEhnSkZIWDJfdl9QYlF4U2ItTmpSdFZoV0t3SGJ2VXZRakp1XzVyWVBGMnEtaVpJRnFtcmM?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Két hónap után újra megnézték, mennyit futnak a Tesla robotaxijai",
+     "summary": "Az októberi elemzésben a felügyelet nélküli flotta heti 558 ezer mérföldnél járt.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CleanTechnica",
+       "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+       "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/"
+      }
+     ]
+    },
+    {
+     "headline": "10,8 millió autót érintettek a 2026-os kínai visszahívások",
+     "summary": "A visszahívási bejegyzésekben számolt érintett autók 52,8 százaléka Tesla volt.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "10.8M China auto recalls in 2026, nearly 4M above 2025, Tesla accounts for 52%",
+       "url": "https://carnewschina.com/2026/12/25/10-8m-china-recalls-2026-tesla-door-handle-standard/"
+      }
+     ]
+    },
+    {
+     "headline": "A BYD megnyitja háromezredik autópályás Flash töltőállomását",
+     "summary": "A helyszín Északkelet-Kínában van, az éves kétezres célt már szeptemberben elérték.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CnEVPost",
+       "title": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance",
+       "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "A Tesla kivette a Dumb Summon funkciót az FSD 15 mellől",
+     "summary": "Az érintett autók tulajdonosai az alkalmazásból már csak az Actually Smart Summont indíthatják.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Not a Tesla App",
+       "title": "Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS",
+       "url": "https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass"
+      }
+     ]
+    },
+    {
+     "headline": "A Rivian R2 Performance legyőzte a Tesla Model Y Performance-t",
+     "summary": "Az Edmunds U-Drags futamán két tizedmásodperc döntött a Rivian javára.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Rivian R2 Performance Beats Tesla Model Y Performance in U-Drags [Video]",
+       "url": "https://driveteslacanada.ca/news/rivian-r2-beats-tesla-model-y-performance-u-drags/?utm_source=rss&utm_medium=rss&utm_campaign=rivian-r2-beats-tesla-model-y-performance-u-drags"
+      }
+     ]
+    },
+    {
+     "headline": "Az InsideEVs véleménycikke a Hyundai és a Kia villanyautóiról",
+     "summary": "A szerző arról ír, miért nehezebb számára villanyautó-rajongóként támogatni a két márkát.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "InsideEVs",
+       "title": "I Love EVs, But Kia and Hyundai Are Making That Harder",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1lkRWN0M2x5UkJoWExRcG8ycW1DWmJlcGVoVWZkdkhBSHp0dUxHandKSjlWVUtUcTh2VzhFbzVzVWE4SDFNWms2bm9LMXhwNTZ2NnZ2SDlxMC1fNW9udnRmVFRUeHdHSTFhWWhYSUNCTUg4SUtXODVfUHlQRVdzdQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-24T07:03:44Z",
+   "end": "2026-12-24T19:03:44Z",
+   "new_items": 48,
+   "failed_sources": [
+    "@Tesla",
+    "@teslaeurope",
+    "@TeslaCharging",
+    "@elonmusk",
+    "@BYDGlobal",
+    "@catl_official",
+    "@XiaomiEV",
+    "@XPengMotors",
+    "@NIOGlobal",
+    "@Rivian",
+    "@LucidMotors",
+    "@Waymo",
+    "@HMGnewsroom",
+    "@ACEA_auto",
+    "@PorscheNewsroom"
+   ],
+   "stories": [
+    {
+     "headline": "1600 kilométeres téli úton tesztelték az új BMW i3-at",
+     "summary": "A próba során azt mérték, mennyi időt kell töltéssel tölteni egy hosszú téli úton.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "InsideEVs",
+       "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+       "url": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/"
+      }
+     ]
+    },
+    {
+     "headline": "Csoportos pert kezdeményeztek az USA-ban a Mercedes EQB akkuja miatt",
+     "summary": "A delaware-i kereset szerint a gyártó nem tájékoztatta a vevőket az akku tűzveszélyéről.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+       "url": "https://driveteslacanada.ca/news/mercedes-benz-eqb-fire-recall-class-action-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=mercedes-benz-eqb-fire-recall-class-action-lawsuit"
+      }
+     ]
+    },
+    {
+     "headline": "Leáll a Honda Prologue gyártása, véget ér a GM-mel való együttműködés",
+     "summary": "Az elektromos modell 2026-ban fut ki, a Honda pedig a Nissannal tervez szoftverfejlesztést.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Motor1",
+       "title": "Honda Ends 25-Year GM Partnership As Prologue Dies",
+       "url": "https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/"
+      }
+     ]
+    },
+    {
+     "headline": "Három hónap alatt 500 Geely E2 fogyott Magyarországon",
+     "summary": "A kínai márka elektromos kisautója az itthoni forgalmazás első negyedévében érte el ezt a számot.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "autoszektor.hu",
+       "title": "Három hónap alatt már 500 db Geely E2 fogyott Magyarországon",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanRva0JhNWVoWGZ5SEYyNFZjN3I5UTNra0p1bzdKVmhFN0tvZjJpak00dXZlUHV4RTVRNkhpQU1GSzc1WGF1R3NoZEdCVUZ0TGF3ZVN6OTl2bGVaVHd0ZVZoYk9PUlNnZWF0cVl1eE9ydWhLajdGczNULXdrS21YTU92bnFvQ1JZdDYwdmhZc0tiMWtqMm5LaHlqVmh2TkU?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Ingyenes javítási útmutatókat kínál elektromos pickupjához a Slate",
+     "summary": "A gyártó saját márkaszervizek helyett mintegy 3000 helyi műhelyre támaszkodna.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Torque News",
+       "title": "Can Free DIY Repair Manuals and 3,000 Local Shops Replace Dealerships? Slate’s Electric Truck Is About to Find Out, With One Big Catch",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZTJkQTB5d1ZCUk5HUHNNZEpnQ3JEaFJpVEd6QUtmMEc5emRDTGpUcW5nbm92RlBLMy0wMXBrMktiZXF6WHVPUWlLWm0zT21WR0tCTkN3TXNkQTFCSXRPeUZCclZPVFJTbzVmMHZxRTExaFV4cGQxcXhkbzJvekJLX25tMVVGYUV6VHo0V0tPYVc5V0l2RVpZYkJ3NzdyaTJpcDFPMUFSNWR1SGpLdkZZRjE2eEJ6VjRBOTduSmhzODU?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Elektromos szárnyashajót terveznek 42 utasra",
+     "summary": "A víz alatti szárnyakon haladó komp a tervek szerint 2029-től állhat forgalomba.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Interesting Engineering",
+       "title": "New electric ferry on foils could carry 42 passengers from 2029",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnd1RXVGWmYzOE1WcDJGZWJVSUJVZFhxS1N2WDVsMWRvUkJxb1V4WHZyR3g1ZHlfWXBEVkNZTmRQQjczVWlrOWNaYThobkdQcG9aMDlIVlduOXNQY2habXFuOWp4aTl3X29pRG5PZXdMQ2pZZ0FJc2ZFZFZQaVBNRWxIVndRMnpoRDRmVkp0dl8?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Puerto Maderóban töltenék a világ legnagyobb elektromos hajóját",
+     "summary": "A Buenos Aires-i kikötőben argentin technológiával oldanák meg a hajó töltését.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Noticias Ambientales",
+       "title": "The world’s largest electric ship will be recharged in Puerto Madero with Argentine technology",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWU9zVW53ekhIYWc1RWRmaUkwcEZzdjJQcXZUd2d1R2JZYzVDTFMwRnhBaFpialUyVkNEXzdVWVcza0QzZzhwY1ljTkRTVUI2Q2lJMWdJaWh1eWRwSWlQdFZHQjVTT2VaYjBiMGpqOWRlNTVMdWlYOTZoQW9NZk5rdFNFaWhOQmZGYnFPSVkyMHRqVzZmNWFocl9KNENlSHVpdERkcnY2SVRJX0ZtTWJoN1ZPUkoyaTBTUHNwTV8tNnN6VnE3N1cyOE94a2QwVzFRRWFxalpzSDHSAd4BQVVfeXFMT3ZYLV9vMTkxckhpUTRTV1BFTkpiNG52OTVVOFlxYzhNNS00TTk4eUhwUkFISFNESWtOcmdhbXU2Zkd6SVdjblB0VzRpTFBHQi1udkZ1WjZjYURYN0s4ZU45SEV6WlhtZWhOUFVvMVpPWUtkaFNZcGc2eHphOFVEVGJpMFN4ZWR3MUptcUg4bkUwbWtxSEVEOHF5OHlnbXFBU09ZNTZsWWZHT1hRTHQwNW1qbUVyVUd1MDRfSmFSYVB1RU01ZlJQeUVsN1ItNVYtRjNQdjd4WUZqd2o1M0Jn?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Elektromos Rivian furgon szállítja a síelőket Utahban",
+     "summary": "A Powder Mountain síterepen egy utasszállításra átalakított Commercial Van állt szolgálatba.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Rivian Commercial Van Gets New Life as Utah Ski Shuttle",
+       "url": "https://driveteslacanada.ca/news/rivian-commercial-van-powder-mountain-ski-shuttle/?utm_source=rss&utm_medium=rss&utm_campaign=rivian-commercial-van-powder-mountain-ski-shuttle"
+      }
+     ]
+    },
+    {
+     "headline": "Több memóriát kapott a böngésző az Intel Atom-os Teslákban",
+     "summary": "A tulajdonosok szerint az ünnepi frissítés után megduplázódott a böngésző memóriakerete.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Tesla’s Holiday Update doubles available browser memory on older Intel cars",
+       "url": "https://driveteslacanada.ca/news/tesla-intel-browser-holiday-update-hw3/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-intel-browser-holiday-update-hw3"
+      }
+     ]
+    },
+    {
+     "headline": "Connecticutban gyártanak villanyoszlopokra szerelhető autótöltőket",
+     "summary": "A töltőpontok meglévő közvilágítási oszlopokra kerülhetnek az utcai parkolóhelyek mellett.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "NewsBreak: Local News & Alerts",
+       "title": "EV battery chargers for lampposts are being made in Connecticut",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZm93Q1BoM1ZGcUFfaGh6WDhTdTJTcTB5S3BEQ2c2Q3RhUkNiNTcwbnFPZlE1UDBjSW9lOGlkSEpBNEhYWl9UYTZZZ0xKQURnbl83akFQaDJLWXRzZVVJemRIQ1ljQ1BqOXVqZ2FDcjlMSHZqc0htcEtaZG9LMm5wWTJyMkdETXRWNUhBeFdnQVY0R2FDUUFGQmpzcC1BMzdVRWpLSXk0NDU4VXB1a0NQakJzZ1VGQmJ5?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-23T23:48:30Z",
+   "end": "2026-12-24T11:48:30Z",
+   "new_items": 131,
+   "failed_sources": [
+    "@Tesla",
+    "@teslaeurope",
+    "@TeslaCharging",
+    "@elonmusk",
+    "@BYDGlobal",
+    "@catl_official",
+    "@XiaomiEV",
+    "@XPengMotors",
+    "@NIOGlobal",
+    "@Rivian",
+    "@LucidMotors",
+    "@Waymo",
+    "@HMGnewsroom",
+    "@ACEA_auto",
+    "@PorscheNewsroom"
+   ],
+   "stories": [
+    {
+     "headline": "A BYD T5 elektromos teherautója is megkapja a Flash töltést",
+     "summary": "A gyártó szerint a személyautóknál is használt töltőkön 8 perc alatt érhető el a 10–70%.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "BYD brings Flash Charging to light trucks with T5, claiming 10-70% in 8 minutes",
+       "url": "https://carnewschina.com/2026/12/24/byd-brings-flash-charging-to-light-trucks-with-t5-claiming-10-70-in-8-minutes/"
+      },
+      {
+       "name": "CnEVPost",
+       "title": "BYD commercial vehicles enter flash charging era as T5 light truck charges from 10% to 70% in 8 minutes",
+       "url": "https://cnevpost.com/2026/12/24/byd-commercial-vehicles-enter-flash-charging-era/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Elindult a frissített Zeekr 001 előrendelése Kínában",
+     "summary": "Január 8-án kezdődnek az átadások, a 95 kWh-s akku 10–80%-ra akár 5,5 perc alatt tölthető.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "2027 Zeekr 001 starts presales in China with 5.5-minute 10-80% charging",
+       "url": "https://carnewschina.com/2026/12/24/2027-zeekr-001-starts-presales-in-china-with-5-5-minute-10-80-charging/"
+      },
+      {
+       "name": "CnEVPost",
+       "title": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
+       "url": "https://cnevpost.com/2026/12/24/zeekr-starts-pre-sales-2027-001/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "7,62 kWh/100 km-es fogyasztással ért el Guinness-rekordot az Aion Ray 7",
+     "summary": "A Huawei hajtásával felszerelt villanyautó kilenc várost érintő úton futotta az értéket.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Vietnam.vn",
+       "title": "Elektromos autó Guinness-rekordot döntött a legalacsonyabb áramfogyasztás terén.",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWlBDMUQzS25EWHJaWGhGdy12U04zUzFaT19wamlvU1V0T2FoT0MyM083X2wwYmN4bjNjeWVxdXpBUUt4WDBQMUVWMUxDQkJfQ0xnSVhjelJsbU1WSEl3NGtfR1JQTGlKSTVuMVo0eExseDZHU0hodw?oc=5"
+      },
+      {
+       "name": "CarNewsChina",
+       "title": "Huawei-powered Aion Ray 7 uses 7.62 kWh/100 km in Guinness-certified nine-city drive",
+       "url": "https://carnewschina.com/2026/12/24/huawei-powered-aion-ray-7-uses-7-62-kwh-100-km-in-guinness-certified-nine-city-drive/"
+      }
+     ]
+    },
+    {
+     "headline": "Mind a 19 vizsgált kínai modell öt csillagot kapott az Euro NCAP-tól",
+     "summary": "Az összesítésben szereplő kínai autók mind elérték a szervezet legjobb minősítését.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Electrek",
+       "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+       "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/"
+      }
+     ]
+    },
+    {
+     "headline": "1300 kilométert tett meg egy napelemes teherbicikli az Alpokban",
+     "summary": "A 61 kilós elektromos kerékpárra 200 wattnyi napelemet szereltek.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CleanTechnica",
+       "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
+       "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/"
+      }
+     ]
+    },
+    {
+     "headline": "Az Egyesült Királyságba viszi Flash villámtöltőit a BYD",
+     "summary": "A rendszer legfeljebb 1500 kW teljesítményt adhat le a kompatibilis autóknak.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Charged EVs",
+       "title": "BYD brings its five-minute Flash EV Chargers to the UK",
+       "url": "https://chargedevs.com/newswire/byd-brings-its-five-minute-flash-ev-chargers-to-the-uk/"
+      }
+     ]
+    },
+    {
+     "headline": "Halálos baleset után figyelmeztették a SAIC elektromos taxik sofőrjeit",
+     "summary": "Hongkongban egy Mifa 7 áttörte egy parkolóház korlátját, majd 20 métert zuhant.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Hong Kong warns SAIC EV taxi drivers after “phantom acceleration” causes fatal crash",
+       "url": "https://carnewschina.com/2026/12/24/hong-kong-warns-saic-ev-taxi-drivers-after-phantom-acceleration-causes-fatal-crash/"
+      }
+     ]
+    },
+    {
+     "headline": "A Portfolio szerint nincs gyártási engedélye a szegedi BYD-gyárnak",
+     "summary": "A lap az üzem engedélyezési helyzetéről közölt új információt a leállásról szóló hírek után.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Portfolio.hu",
+       "title": "Nincs gyártási engedélye a szegedi BYD-gyárnak",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenpMQ0dwMlVFcWVLRUk3Q3pYcVNWT05OV2JRQVpIR1BPMFNuV25wc0V3OEU2WjBwZTVGaGE4cjJDZ1JjYXRvQ2F4RUhLWTk3SXBLcjVZS3hUeG5jNGkwM2h3d0Q4RDJhVDRjNWV3RDV2aXZ1RVp2MkdYeFhrU3hiSC1jSlM0LU85NjY5R3NUY2J2SHFRcjZHNA?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Háromszoros árkülönbség is lehet a nyilvános autótöltőknél",
+     "summary": "A HVG azt vizsgálta, mennyit fizethetnek azok, akik nem tudnak otthon tölteni.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "hvg.hu",
+       "title": "Háromszoros árkülönbség az áramkutaknál: mire számíthat egy elektromos autós, aki nem otthon tölt?",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHZkY1ZDeTVqeXA2VGMzdmpDZVVGdUlEaWhFNUZQQ2VSenJoWWVfamZsYWF3M2RZVi1yMGJ3UUl0VnRhcXpjYVBCQ2hRSURFQlpfd2Q5VzZGZWdWVXlUN0duU1JzUHdLU1ptc1hFZlM0cklJbVdqbFBCYkNSUzhPdm4zM2xDUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "3,2 milliárd kilométer adataiból vizsgálták a villanyautók akkuit",
+     "summary": "Az elemzés valós használatból származó futásteljesítmény-adatokra épült.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Bendigo Advertiser",
+       "title": "Amazing results of 3.2b km EV battery test",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRldzcE5FWlpJN094SEVlckJDY3FmTWpDdlFmd0tjdmEyTWZqd1I2RkR5MTlFZGVpNDdXX1dWd08wcXlpckphRFNnTVBnTTNDMHp1NFNYTHVQclVHeDY5cnlTbTlKZ1lpMG5aejEwLURwYXV3alhoRld6a0duYXlKRl9HYUdMY3hiaG1uVzhfTU9HRVBLNlpYcw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Koppintással lehet majd úti célt kijelölni a Tesla Reality View nézetében",
+     "summary": "A Tesla mérnöke szerint az autó a kijelölt pontra vezethet, vagy oda is parkolhat.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Not a Tesla App",
+       "title": "Tesla FSD Engineer Confirms Tap-to-Drive Is Coming Soon",
+       "url": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon"
+      }
+     ]
+    },
+    {
+     "headline": "Középre tett akkumulátorral tervez elektromos kisautót a Prism EV",
+     "summary": "A brit koncepcióban hátrafelé néznek a hátsó ülések, a cél a kisebb tömeg és nagyobb hatótáv.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "EV Central Australia",
+       "title": "Small electric cars with almost 1000km of range? Radical British EV design turns the back seats around and puts batteries in the middle",
+       "url": "https://evcentral.com.au/small-electric-cars-with-almost-1000km-of-range-radical-british-ev-design-turns-the-back-seats-around-and-puts-batteries-in-the-middle/"
+      }
+     ]
+    },
+    {
+     "headline": "Német autópályán tesztelhet 4-es szintű önvezetést az Audi",
+     "summary": "A KBA 130 km/h-ig engedi a próbát, a sofőrnek 120 másodpercen belül kell átvennie a vezetést.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Motor1",
+       "title": "Audi Gets Green Light To Test Level 4 Self-Driving Cars On The Autobahn",
+       "url": "https://www.motor1.com/news/819979/audi-level-4-autobahn-testing/"
+      }
+     ]
+    },
+    {
+     "headline": "Elbocsátásokba kezdett a LiveWire a csődvédelmi eljárás alatt",
+     "summary": "A Harley-Davidson elektromos motormárkája az amerikai Chapter 11 szerint szervezné át magát.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "The Autopian",
+       "title": "Harley-Davidson’s Bankrupt Electric Motorcycle Brand Just Kneecapped Its Best Bet For Survival",
+       "url": "https://www.theautopian.com/harley-davidsons-bankrupt-electric-motorcycle-brand-just-kneecapped-its-best-bet-for-survival/"
+      }
+     ]
+    },
+    {
+     "headline": "Novemberben minden nyolcadik új autó kínai volt Magyarországon",
+     "summary": "A hazai adat az új autók teljes piacára vonatkozik, nem csak a villanyautókra.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Dehir",
+       "title": "Magyarországon novemberben minden nyolcadik új autó kínai, az unióban a villanyautók tarolnak",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmxXbEc5MVBLME9UTkNKVUhoQjFkV3VnaXl1YVFJeWNTUjhwbW9vejJubVNQbzRBczBKa21qbEQ5b0l1RHhYSXh1RHB6YVBKZ1NLS0czLTJtTzRwNUxjTjNSZXZFTURfd0FEZ2V0aFFlWTAzZmRjQTgzM0RfR2tYNEhiNFFoM2NzZ081NWNIbGMxZmM1bDV3eWx5M2RLRk16MUt4MlluQ3p5d0hHTmZxSUlmaFdyUlVUMDU0VnZpZ2xRN1hN?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-23T06:02:16Z",
+   "end": "2026-12-23T18:02:16Z",
+   "new_items": 108,
+   "failed_sources": [
+    "@Tesla",
+    "@teslaeurope",
+    "@TeslaCharging",
+    "@elonmusk",
+    "@BYDGlobal",
+    "@catl_official",
+    "@XiaomiEV",
+    "@XPengMotors",
+    "@NIOGlobal",
+    "@Rivian",
+    "@LucidMotors",
+    "@Waymo",
+    "@HMGnewsroom",
+    "@ACEA_auto",
+    "@PorscheNewsroom"
+   ],
+   "stories": [
+    {
+     "headline": "Átadták az első Tesla Cybercabot egy magánvevőnek",
+     "summary": "A kormánykerék nélküli kétüléses autó magától hajtott austini tulajdonosa házához.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "InsideEVs",
+       "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+       "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/"
+      },
+      {
+       "name": "Teslarati",
+       "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+       "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/"
+      },
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Tesla Delivers First Customer Cybercab, Car Drives Itself to Owner [Video]",
+       "url": "https://driveteslacanada.ca/news/first-cybercab-delivery-matt-holm/?utm_source=rss&utm_medium=rss&utm_campaign=first-cybercab-delivery-matt-holm"
+      }
+     ]
+    },
+    {
+     "headline": "75 ezer euróért rendelhető elő Európában az elektromos SC01",
+     "summary": "A 429 lóerős kínai roadster álló helyzetből három másodpercen belül éri el a 100 km/órát.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+       "url": "https://carnewschina.com/2026/12/23/sc01-chinese-electric-roadster-opens-presales-in-europe-at-75000-eur/"
+      },
+      {
+       "name": "InsideEVs",
+       "title": "China’s $32,000 Electric Sports Car Is Far More Expensive In Europe",
+       "url": "https://insideevs.com/news/819884/sc01-ev-sports-car-europe/"
+      }
+     ]
+    },
+    {
+     "headline": "Bal hátsó abroncsa nélkül ment tovább egy Tesla robotaxi",
+     "summary": "Az éjszakai felvételen látszik, ahogy a Model Y felnije szikrázik az úton.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Electrek",
+       "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+       "url": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/"
+      }
+     ]
+    },
+    {
+     "headline": "Világszerte több mint 70 ezer Kia PV5 fogyott",
+     "summary": "Európában idén a kategóriájában eladott elektromos furgonok harmadát adta a modell.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Electrek",
+       "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
+       "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/"
+      }
+     ]
+    },
+    {
+     "headline": "Kézi vezetésnél is szabályozza a visszatáplálást az Xpeng frissítése",
+     "summary": "A kínai XOS 6.4.0 először a G9L és a Mona L05 modelleken használja erre a VLA 2.0-t.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Xpeng XOS 6.4.0 update in China uses driving AI to slow cars in manual driving",
+       "url": "https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving/"
+      }
+     ]
+    },
+    {
+     "headline": "Ausztráliában késik, Németországban elmarad a céltól a BYD villámtöltő-hálózata",
+     "summary": "Az 1500 kW-os töltők ausztrál rajtja 2027 végére csúszik; a német cél 300 állomás volt.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "BYD’s 1,500 kW Flash Chargers delayed in Australia, German rollout misses 300-station target",
+       "url": "https://carnewschina.com/2026/12/23/byd-1500kw-flash-charging-delay-germany-australia/"
+      }
+     ]
+    },
+    {
+     "headline": "Hamburgban tárgyal robotaxik teszteléséről a Tesla",
+     "summary": "A város a tervek szerint szolgáltatónként legfeljebb 100 járművet engedne a tesztbe.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Tesla in talks to bring up to 100 Robotaxis to Hamburg",
+       "url": "https://driveteslacanada.ca/news/tesla-hamburg-robotaxi-talks/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-hamburg-robotaxi-talks"
+      }
+     ]
+    },
+    {
+     "headline": "A Google Gemini 32 funkciót vezérel a Polestar 4-ben",
+     "summary": "Hangparanccsal a vezetési mód, az utastér és a töltés beállításai is módosíthatók.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Motor1",
+       "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+       "url": "https://www.motor1.com/news/819892/polestar-4-gemini-custom-actions/"
+      }
+     ]
+    },
+    {
+     "headline": "Kipróbálta a Vezess az új 3-as BMW elektromos változatát",
+     "summary": "A teszt azt vizsgálta, milyen vezetni a benzines hajtással is kínált modell villanyos kivitelét.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Vezess",
+       "title": "BMW még az új 3-as? Itt a válasz",
+       "url": "https://www.vezess.hu/ujauto-teszt/2026/12/23/bmw-i3-50-xdrive-teszt-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "A Trump-kormány bírálta a Ford és a CATL akkumulátoros megállapodását",
+     "summary": "Az együttműködés a Ford hárommilliárd dolláros michigani akkugyárához kapcsolódik.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "InsideEVs",
+       "title": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DVTc3VThFMGJEbVhlVDNQWHZkWDBDdkZhMkdRMEtkYjVIZHM4cWQ3bjVqN1NLQ09kUGF5ZDlXaEVqSXI5clZONl9Ob25EYkp1b0htRHdiMDQ2RzN3WUw4TTRWSFJBZGx1UHY3RHhhWlVFMnowSzRYTXZITQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Január 8-án debütál a Geely Galaxy TT Brüsszelben",
+     "summary": "Az elektromos szedánt a 2027-es Brüsszeli Autószalonon mutatják be.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+       "url": "https://carnewschina.com/2026/12/23/geely-galaxy-tt-sedan-to-debut-at-the-brussels-motor-show-on-january-8/"
+      }
+     ]
+    },
+    {
+     "headline": "Átalakította a Model S és X kezelőfelületét a Tesla",
+     "summary": "Az FSD 15.1.6 teljes képernyős Reality View-t és új műszeregységnézetet hoz.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Not a Tesla App",
+       "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
+       "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster"
+      }
+     ]
+    },
+    {
+     "headline": "Idén mintegy 350 töltőkábelt loptak el a québeci Circuit électrique hálózatból",
+     "summary": "A Hydro-Québec szerint 2025-ben még nagyjából 50 rézkábel tűnt el a hálózatból.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Drive Tesla Canada",
+       "title": "Quebec’s Circuit électrique hit by 350 copper cable thefts in 2026, up from 50 last year",
+       "url": "https://driveteslacanada.ca/news/circuit-electrique-charging-cable-thefts-quebec-2026/?utm_source=rss&utm_medium=rss&utm_campaign=circuit-electrique-charging-cable-thefts-quebec-2026"
+      }
+     ]
+    },
+    {
+     "headline": "2027 végén érkezik Ausztráliába a második generációs Polestar 2",
+     "summary": "A márka legolcsóbb elektromos SUV-ja, a Polestar 7, 2028-ban követi az ausztrál piacon.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "EV Central Australia",
+       "title": "Polestar’s model range reboot: All-new Polestar 2 confirmed for 2027 Australian launch, cheaper electric SUV follows in 2028",
+       "url": "https://evcentral.com.au/polestars-model-range-reboot-all-new-polestar-2-confirmed-for-2027-australian-launch-cheaper-electric-suv-follows-in-2028/"
+      }
+     ]
+    },
+    {
+     "headline": "Rendőrségi járőrautót épít a Rivian R2-ből a HedFleet",
+     "summary": "Az elektromos SUV rendőrségi átalakításához a Rivian nem nyújt gyári támogatást.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Motor1",
+       "title": "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way",
+       "url": "https://www.motor1.com/news/819832/hedfleet-rivian-r2-police-aftermarket/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": "2026-12-22T22:38:08Z",
+   "end": "2026-12-23T10:38:08Z",
+   "new_items": 89,
+   "failed_sources": [
+    "InsideEVs",
+    "EV Central Australia",
+    "Motor1",
+    "@Tesla",
+    "@teslaeurope",
+    "@TeslaCharging",
+    "@elonmusk",
+    "@BYDGlobal",
+    "@catl_official",
+    "@XiaomiEV",
+    "@XPengMotors",
+    "@NIOGlobal",
+    "@Rivian",
+    "@LucidMotors",
+    "@Waymo",
+    "@HMGnewsroom",
+    "@ACEA_auto",
+    "@PorscheNewsroom"
+   ],
+   "stories": [
+    {
+     "headline": "Egy balesetes Chery iCar 03T karosszériája szétnyílt a C-oszlopnál",
+     "summary": "A képeken látszik, hogy a karosszéria hátul felszakadt, de az ok egyelőre nem ismert.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "Chery iCar 03T body splits near C-pillar in apparent front-end crash, cause unknown",
+       "url": "https://carnewschina.com/2026/12/23/chery-icar-03t-body-splits-near-c-pillar-in-apparent-front-end-crash-cause-unknown/"
+      }
+     ]
+    },
+    {
+     "headline": "A Volkswagen egyes ID. modellekben akkumulátort cserél",
+     "summary": "A cseréket 2027 első negyedévére tervezik, a vezetők minőségi gondokat ismertek el.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "Elektroauto News",
+       "title": "VW-Rückrufe: Manager nennen Akku-Tausch „absolutes Desaster“",
+       "url": "https://www.elektroauto-news.net/audi/vw-rueckrufe-manager-nennen-akku-tausch-absolutes-desaster"
+      }
+     ]
+    },
+    {
+     "headline": "Már kisebb rezgések is leállították a Wolfe Island-i kompot",
+     "summary": "A CBC által ismertetett jelentések a tavaly karácsonyi meghibásodást vizsgálták.",
+     "score": 8,
+     "sources": [
+      {
+       "name": "CBC",
+       "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0JhNGlSZ3F6blhSMGgzR1FBM1hOTTQ5NWJZa19QVU9uZHpYZ0hCWTFpbXdyMUFwckxPX2xxbjF3cFhPcHcxOGR3V3BoT1NET0tBU0NWVnNoNVRrU0wtWHFNRmpmam5lQnQ2LVhndllUdWtXMDAyX2I1UHg2a0NyUHowUll1cGdya0w5a3B3WUNNdTdmZnVv?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "A Nio 2028-tól 46 milliméteres CATL-cellákra váltana",
+     "summary": "Az NMC-akkukhoz hengeres cellákat terveznek, és az akkucserében is bővítik az együttműködést.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Electrive",
+       "title": "Nio to use 46-millimetre CATL cells from 2028 onwards",
+       "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+      },
+      {
+       "name": "CarNewsChina",
+       "title": "Nio and CATL deepen alliance, with large cylindrical batteries as the next focus",
+       "url": "https://carnewschina.com/2026/12/23/nio-and-catl-deepen-alliance-with-large-cylindrical-batteries-as-the-next-focus/"
+      },
+      {
+       "name": "CnEVPost",
+       "title": "Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus",
+       "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "A rotterdami bíróság elutasította a JLR szerzői jogi keresetét a BYD ellen",
+     "summary": "A Ti 7-ről közzétett fotók nem sértenek szerzői jogot, de az uniós eladási tilalom marad.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "CarNewsChina",
+       "title": "BYD Ti 7 has “a completely different face” from Land Rover Defender, Dutch judge says of social media images",
+       "url": "https://carnewschina.com/2026/12/23/byd-ti-7-has-a-completely-different-face-from-land-rover-defender-dutch-judge-says-of-social-media-images/"
+      },
+      {
+       "name": "CnEVPost",
+       "title": "Dutch court dismisses Jaguar Land Rover's copyright lawsuit against BYD over Ti7",
+       "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "A VW és a Škoda nem garantálja a villanyautó-támogatást",
+     "summary": "Az ID. Polo és az Epiq vevői viselik a kockázatot, ha a hosszú várakozás miatt elesnek tőle.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Elektroauto News",
+       "title": "VW und Škoda wollen keine Garantie für E-Auto-Prämie geben",
+       "url": "https://www.elektroauto-news.net/news/vw-skoda-keine-garantie-e-auto-praemie"
+      }
+     ]
+    },
+    {
+     "headline": "Legalább tíz európai piacon támogatná az otthoni töltést a Volvo",
+     "summary": "Németország is szerepel a lehetséges helyszínek között, de ott még nincs kijelölt partner.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Elektroauto News",
+       "title": "Gratis-Strom für Volvo-Fahrer:innen – bald auch in Deutschland?",
+       "url": "https://www.elektroauto-news.net/news/gratis-strom-volvo-fahrer-bald-deutschland"
+      }
+     ]
+    },
+    {
+     "headline": "Dolgozói beszámolók szerint szünetel a gyártás a szegedi BYD-üzemben",
+     "summary": "A Vezessnek nyilatkozó munkavállalók szerint január 11-ig tart a leállás.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "Vezess",
+       "title": "Baj van a szegedi BYD-nál, hetekre leállt a gyártás",
+       "url": "https://www.vezess.hu/hirek/2026/12/23/baj-van-a-szegedi-byd-nal-hetekre-leallt-a-gyartas/"
+      }
+     ]
+    },
+    {
+     "headline": "Németországban átadják az első elektromos MAN eTGL teherautókat",
+     "summary": "Az eTGL a gyártó akkumulátoros teherautó-kínálatának könnyebb modellje.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "KarloBag.eu",
+       "title": "MAN eTGL electric truck: first deliveries begin in Germany",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDN6S3JvNmgxY1IwMWdqSlNWanJUYm1BTEhhZ1dhTGViLWZTQVZueUNTdzhzbGctWk5DcmQtUnZvbFgwT3RLeFVmVVRHMlZYTjN3UWdta3c0cmU1VHFEaC1FWkFlVkh1XzE0NzNoSXpiQ1lxbE9DRGVYNEVBRVM3V1J4R3E2Rm5uZm11MkJJd21uakxpeTBySDFGeVk3Q29FdGpMYk1pbjNqOHgyQ0g3Y0ZrVmlXbGl1S1U3RXZn?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "A Nissan piacra vinné első szilárdtestakkus villanyautóját",
+     "summary": "A japán gyártó a technológiát saját elektromos modelljében készül bevezetni.",
+     "score": 7,
+     "sources": [
+      {
+       "name": "TechPana",
+       "title": "Nissan to launch its first electric car with a solid-state battery",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUmJtRTlmYTRSYWw2b2JiSF9xQWNUcEFnNUtlTnl3ZkI2aXNvMnloSml5Z3dWNjNsbGdpci1Vdmx4UmRxYVJPMDE4VUJuQk02TUFxc3h5SWxYaEIwcV9McTNYUFhNVE1wSDB5aEx0MUh1VDJ5bFRBbTNFUDFRY1U1VnprbVhvdUJoX0s2dkVkcy1qdDJaSGY4aDdkM2QwTkhTaDRDNjVPTFJoNTA0dHFqRXZNanNWOU5hYUZKM1RsN1dDOUw3S09GVjRNcGJoZ1N4NUltZ3RSVXp4M2lOcm1iaEZFbGhTZk5YazQtTGd1ZWJSb2ZReGZUQ2piUzlxWTVKbDJFeXRUNkw2alhCN0NOR0Z2MVAzMFVtNm5PSnUzTjNBelNNZXFUdjRfOHZjS0F2NlU0cXRHRUU0SllhY1E?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Megkapja a GM új hangasszisztensét a 2027-es Cadillac Lyriq",
+     "summary": "Az OnStar Assistant természetes nyelvű utasításokkal is vezérli az autó egyes funkcióit.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Electrek",
+       "title": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
+       "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/"
+      }
+     ]
+    },
+    {
+     "headline": "Ötről 15 városra bővült a Waymo robotaxi-szolgáltatása 2026-ban",
+     "summary": "Az év során tíz új városban vált elérhetővé a sofőr nélküli utazás.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CleanTechnica",
+       "title": "From 5 Cities to 15: How Waymo Scaled in 2026",
+       "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Berlinben tervez robotaxizást a Pony AI, a Verne és az Uber",
+     "summary": "A fizető utasok nélküli tesztelés várhatóan 2027 elején kezdődik.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "CnEVPost",
+       "title": "Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber",
+       "url": "https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Dél-koreai tisztviselő: a Hyundai miatt várhat a Tesla FSD-je",
+     "summary": "A tisztviselő szerint a kormány időt adhat a hazai gyártónak a felzárkózásra.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "Teslarati",
+       "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
+       "url": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/"
+      }
+     ]
+    },
+    {
+     "headline": "Hálózati késések fékezik a brit töltőtelepítéseket",
+     "summary": "A csatlakozási várólisták veszélyeztetik a 2030-ra kitűzött 300 ezer töltőpontos célt.",
+     "score": 6,
+     "sources": [
+      {
+       "name": "EV Infrastructure News",
+       "title": "DNO connection delays: Why grid capacity is the biggest barrier to EV charging rollout in the UK",
+       "url": "https://www.evinfrastructurenews.com/ev-networks/dno-connection-delays-ev-charging-grid-queue-explained"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
